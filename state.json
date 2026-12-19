@@ -1,9 +1,6 @@
 {
-  "last_run": "2026-12-19T05:47:58.048231437Z",
+  "last_run": "2026-12-19T11:06:49.143567672Z",
   "seen_links": [
-    "https://arxiv.org/abs/2612.09200",
-    "https://arxiv.org/abs/2612.09477",
-    "https://arxiv.org/abs/2612.09719",
     "https://arxiv.org/abs/2612.10336",
     "https://arxiv.org/abs/2612.10470",
     "https://arxiv.org/abs/2612.10623",
@@ -1000,6 +997,9 @@
     "https://github.com/V3sr/chonk.cpp",
     "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
     "https://project-elyx.github.io/ATor/",
-    "https://github.com/emberian/swarmholler"
+    "https://github.com/emberian/swarmholler",
+    "https://news.ycombinator.com/item?id=50962809",
+    "https://mlnews.fyi/",
+    "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/"
   ]
 }
